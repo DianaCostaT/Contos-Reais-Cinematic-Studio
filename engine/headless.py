@@ -67,7 +67,7 @@ class Renderer:
             try:color=mesh.visual.to_color().vertex_colors[ids,:3]/255 if mesh.visual.kind=='texture' else mesh.visual.vertex_colors[ids,:3]/255
             except (AttributeError,ValueError):color=(.65,.65,.65)
         c=np.broadcast_to(color,v.shape);a=np.ascontiguousarray(np.column_stack((v,n,c)),dtype='f4');vao=U();buf=U()
-        self.gl('GenVertexArrays',None,I,C.POINTER(U))(1,C.byref(vao));self.gl('GenBuffers',None,I,C.POINTER(U))(1,C.byref(buf));self.gl('BindVertexArray',None,U)(vao);self.gl('BindBuffer',None,U)(0x8892,buf);self.gl('BufferData',None,U,C.c_size_t,P,U)(0x8892,a.nbytes,a.ctypes.data,0x88E4)
+        self.gl('GenVertexArrays',None,I,C.POINTER(U))(1,C.byref(vao));self.gl('GenBuffers',None,I,C.POINTER(U))(1,C.byref(buf));self.gl('BindVertexArray',None,U)(vao);self.gl('BindBuffer',None,U,U)(0x8892,buf);self.gl('BufferData',None,U,C.c_size_t,P,U)(0x8892,a.nbytes,a.ctypes.data,0x88E4)
         for j in range(3):self.gl('VertexAttribPointer',None,U,I,U,C.c_ubyte,I,P)(j,3,0x1406,0,36,P(j*12));self.gl('EnableVertexAttribArray',None,U)(j)
         return vao.value,len(a)
     def draw(self,mesh,model,kind=0,metal=.1):
