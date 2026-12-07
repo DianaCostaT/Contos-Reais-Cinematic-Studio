@@ -1,0 +1,40 @@
+{
+  "width": 432,
+  "height": 768,
+  "fps": 24,
+  "narration": "../private/narration.wav",
+  "music": "../private/music.wav",
+  "shots": [
+    {
+      "scene": "aircraft",
+      "duration": 3,
+      "model": "../private/airframe.glb"
+    },
+    {
+      "scene": "ship",
+      "duration": 3
+    },
+    {
+      "scene": "human",
+      "environment": "forest",
+      "duration": 3
+    }
+  ],
+  "captions": [
+    {
+      "start": 0.05,
+      "end": 2.65,
+      "text": "AVIÃO EM VOO"
+    },
+    {
+      "start": 3.05,
+      "end": 5.65,
+      "text": "BARCO EM MOVIMENTO"
+    },
+    {
+      "start": 6.05,
+      "end": 8.65,
+      "text": "PERSONAGEM ARTICULADO"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+# External asset discovery
+
+Khronos glTF Sample Assets: https://github.com/KhronosGroup/glTF-Sample-Assets (per-model licenses, not a blanket license; inspect credits and restrictions before using). Poly Haven: https://polyhaven.com/ and Kenney: https://kenney.nl/assets are candidate libraries; inspect the specific asset's terms and record provenance. Innerscene single-engine propeller aircraft: https://www.innerscene.com/tools/library/3d-parts/single-engine-propeller-aircraft-d6091ef1 (candidate only, not downloaded or tested). No third-party model is redistributed here. Maintain a local asset ledger: source URL, author, license, attribution, sha256, modification notes and verified format. Do not assume a repository's code license covers its models.
