@@ -1,0 +1,3 @@
+# V5
+
+Blender EEVEE is the initial GPU backend, separate from the legacy OpenGL renderer. Legacy V1–V4 and exclusive assets are not published. Manifest time is seconds, positions are meters, aircraft forward is +Y. Imported models must be normalized to that convention. Future work: standalone GLSL backend, animated ocean, volumetric clouds, skeletal characters, physically based material library, word alignment, subtitle compositor, visual editor, scene caching. All external assets require documented licenses before publication. Keep private production material outside Git; .gitignore is convenience, not an access-control mechanism.
