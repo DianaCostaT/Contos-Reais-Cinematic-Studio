@@ -7,6 +7,7 @@ def T(x,y,z):
     m=np.eye(4,dtype='f4');m[:3,3]=(x,y,z);return m
 
 def R(a,axis):return trimesh.transformations.rotation_matrix(a,axis).astype('f4')
+
 def S(x,y,z):return np.diag([x,y,z,1]).astype('f4')
 
 def walk_pose(t,root):
