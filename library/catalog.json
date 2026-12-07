@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "policy": "Only original generic procedural assets or externally licensed assets with recorded attribution.",
+  "models": [
+    {
+      "id": "aircraft",
+      "status": "legacy Blender procedural"
+    },
+    {
+      "id": "ship",
+      "status": "planned"
+    },
+    {
+      "id": "human",
+      "status": "motion preset only"
+    },
+    {
+      "id": "building",
+      "status": "planned"
+    }
+  ],
+  "environments": [
+    "ocean",
+    "forest",
+    "desert",
+    "city",
+    "mountain"
+  ],
+  "materials": [
+    "aluminum",
+    "wood",
+    "glass",
+    "skin",
+    "fabric",
+    "water"
+  ],
+  "external_assets": [],
+  "notes": "Catalog names are design targets, not claims of completed models."
+}
